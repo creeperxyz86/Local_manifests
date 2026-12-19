@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <remote name="creeperxyz86"
+          fetch="https://github.com"
+          revision="lineage-ul-21" />
+
+  <!-- Samsung MSM8916 Common Repos -->
+  <project path="device/samsung/msm8916-common" name="creeperxyz86/android_device_samsung_msm8916-common" groups="device" remote="creeperxyz86" />
+  <project path="device/samsung/qcom-common" name="LineageOS/android_device_samsung_qcom-common" groups="device" remote="github" revision="lineage-21" />
+
+  <!-- Samsung Hardware Repo -->
+  <project path="hardware/samsung" name="creeperxyz86/android_hardware_samsung" remote="creeperxyz86" />
+
+  <!-- Common Samsung MSM8916 Kernel -->
+  <project path="kernel/samsung/msm8916" name="creeperxyz86/android_kernel_samsung_msm8916" remote="creeperxyz86" revision="lineage_ul-21" />
+
+  <!-- Vendor Trees -->
+  <project path="vendor/samsung" name="creeperxyz86/proprietary_vendor_samsung" groups="device" remote="creeperxyz86" />
+
+  <!-- PhhIms (VoLTE) -->
+  <project path="packages/apps/PhhIms" name="creeperxyz86/android_packages_phhims" remote="creeperxyz86" revision="android-14" />
+  <project path="packages/apps/PhhIms/app/jni/rnnoise" name="xiph/rnnoise" remote="github" revision="1cbdbcf1283499bbb2230a6b0f126eb9b236defd" />
+
+  <!-- Dependencies -->
+  <project path="external/sony/boringssl-compat" name="LineageOS/android_external_sony_boringssl-compat" remote="github" revision="lineage-18.1" />
+
+  <!-- GCC 7.2 Toolchain -->
+  <project path="prebuilts/gcc/linux-x86/arm/arm-eabi-7.2" name="Galaxy-MSM8916/android-prebuilts-gcc-linux-x86-arm-arm-eabi-7.2" remote="github" revision="master" />
+
+  <!-- Galaxy On7 Device Trees -->
+  <project path="device/samsung/o7-common" name="creeperxyz86/android_device_samsung_o7-common" groups="device" remote="creeperxyz86" />
+  <project path="device/samsung/o7prolte" name="creeperxyz86/android_device_samsung_o7prolte" groups="device" remote="creeperxyz86" />
+
+</manifest>
